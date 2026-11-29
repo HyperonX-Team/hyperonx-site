@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 
 const GITHUB = "https://github.com/HyperonX-Team";
+const DISCORD = "https://discord.gg/qtS7NvaZc2";
 
 type ProjectId = "blackbox" | "fairwave" | "probatum" | "nightjar" | "rescue";
 
@@ -495,6 +496,9 @@ function App() {
                 <nav className="desktop-nav" aria-label="Main navigation">
                   <a href="#work"><Decode text="Projects" /></a>
                   <a href="#approach"><Decode text="Our thinking" /></a>
+                  <a className="nav-discord" href={DISCORD} target="_blank" rel="noreferrer">
+                    <Decode text="Discord" /> <Arrow diagonal />
+                  </a>
                   <a className="nav-github" href={GITHUB} target="_blank" rel="noreferrer">
                     <Decode text="GitHub" /> <Arrow diagonal />
                   </a>
@@ -518,6 +522,9 @@ function App() {
                 <nav className="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" hidden={!menuOpen}>
                   <a href="#work" onClick={() => setMenuOpen(false)}>Projects <Arrow /></a>
                   <a href="#approach" onClick={() => setMenuOpen(false)}>Our thinking <Arrow /></a>
+                  <a href={DISCORD} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>
+                    Discord <Arrow diagonal />
+                  </a>
                   <a href={GITHUB} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>
                     GitHub <Arrow diagonal />
                   </a>
@@ -758,7 +765,11 @@ function App() {
                 <span className="outro-line">UNDER THE HOOD<span>.</span></span>
               </h2>
               <div className="outro-action">
-                <p>Our work lives in public. Explore the code, follow along, or contribute.</p>
+                <p>Our work lives in public. Explore the code, follow along, or talk to us directly.</p>
+                <a className="button button-light" href={DISCORD} target="_blank" rel="noreferrer">
+                  <Decode text="JOIN THE DISCORD" />
+                  <Arrow diagonal />
+                </a>
                 <a className="button button-outline" href={GITHUB} target="_blank" rel="noreferrer">
                   <Decode text="FIND US ON GITHUB" />
                   <Arrow diagonal />

@@ -1055,6 +1055,16 @@ a:hover .arrow-icon {
   line-height: 1.6;
 }
 
+.outro-action .button + .button {
+  margin-top: 12px;
+}
+
+/* Discord is the primary community CTA; give it the brand accent. */
+.outro-action .button-light:hover {
+  background: #5865f2;
+  color: #ffffff;
+}
+
 .button-outline {
   border: 1px solid #6f6f6f;
   color: #ffffff;
